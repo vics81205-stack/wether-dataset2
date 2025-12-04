@@ -1,0 +1,16 @@
+country,iso_alpha,temperature,humidity,rainfall
+India,IND,32,70,210
+United States,USA,22,55,120
+Canada,CAN,15,60,140
+Brazil,BRA,29,75,300
+Australia,AUS,25,65,110
+United Kingdom,GBR,18,80,90
+Germany,DEU,17,68,85
+France,FRA,19,72,95
+Russia,RUS,10,65,50
+China,CHN,23,60,180
+Japan,JPN,21,67,130
+South Africa,ZAF,26,58,160
+Mexico,MEX,28,70,200
+Saudi Arabia,SAU,35,40,5
+Argentina,ARG,20,75,190
